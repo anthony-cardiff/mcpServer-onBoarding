@@ -47,6 +47,7 @@ export function registerZoomUserTools(
   server.registerTool(
     "preview_zoom_user",
     {
+      title: "11. Preview Zoom User",
       description:
         "Preview Zoom provisioning for a Cardiff new hire. Checks whether the user exists and resolves the standard Cardiff Zoom configuration: Unassigned Zoom Workplace, Zoom Phone Basic, spreadsheet Job Title, and Everyone group membership. Does not create or modify anything.",
 
@@ -390,6 +391,7 @@ export function registerZoomUserTools(
   server.registerTool(
     "create_zoom_user",
     {
+      title: "12. Create Zoom User",
       description:
         "Create or repair the Zoom account for a Cardiff new hire. Applies the standard Cardiff Zoom configuration: Unassigned Zoom Workplace, Zoom Phone Basic enabled, Job Title from Rep Credentials, and Everyone group membership. Requires explicit confirmation.",
 

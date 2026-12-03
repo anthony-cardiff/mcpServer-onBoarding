@@ -19,6 +19,7 @@ function createServer() {
   server.registerTool(
     "test_connection",
     {
+      title: "01. Test Connection",
       description:
         "Test whether the Cardiff Onboarding MCP server is connected.",
       inputSchema: z.object({
@@ -39,9 +40,9 @@ function createServer() {
 
   registerNewHireTools(server);
   registerGoogleUserTools(server);
-  registerSalesforceUserTools(server);
   registerSlackUserTools(server);
   registerSlackInviteEmailTools(server);
+  registerSalesforceUserTools(server);
   registerZoomUserTools(server);
   registerZoomPhoneTools(server);
 

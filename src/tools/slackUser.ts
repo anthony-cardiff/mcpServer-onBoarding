@@ -32,6 +32,7 @@ export function registerSlackUserTools(
   server.registerTool(
     "preview_slack_user",
     {
+      title: "05. Preview Slack User",
       description:
         "Preview Slack provisioning for a Cardiff new hire. Checks whether the Cardiff email already exists in Slack. Does not create or modify anything.",
 
@@ -197,6 +198,7 @@ export function registerSlackUserTools(
   server.registerTool(
     "create_slack_user",
     {
+      title: "06. Create Slack User",
       description:
         "Create the Slack member for a Cardiff new hire through Slack SCIM using their Cardiff email. Cardiff uses Google Workspace SSO, so no Slack password is created. Requires explicit confirmation.",
 
