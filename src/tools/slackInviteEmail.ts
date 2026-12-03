@@ -89,6 +89,7 @@ export function registerSlackInviteEmailTools(
   server.registerTool(
     "preview_slack_invite_email",
     {
+      title: "07. Preview Slack Invite Email",
       description:
         "Preview the Slack access email that would be sent to a Cardiff new hire's Cardiff email address. Includes the Cardiff Slack workspace URL and Google SSO instructions. Does not send anything.",
 
@@ -280,6 +281,7 @@ export function registerSlackInviteEmailTools(
   server.registerTool(
     "send_slack_invite_email",
     {
+      title: "08. Send Slack Invite Email",
       description:
         "Send the Cardiff Slack access email to the new hire's Cardiff email address using Anthony's authenticated Cardiff Gmail account. Requires explicit confirmation.",
 

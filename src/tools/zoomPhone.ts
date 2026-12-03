@@ -177,6 +177,7 @@ export function registerZoomPhoneTools(
   server.registerTool(
     "preview_zoom_phone_options",
     {
+      title: "13. Preview Zoom Phone Options",
       description:
         "Preview Zoom Phone setup for a spreadsheet row. Without phoneNumber, list eligible unassigned native Zoom Toll numbers and manual 858 acquisition instructions. With phoneNumber, validate only the selected number and existing user assignment. Does not modify anything.",
 
@@ -393,6 +394,7 @@ export function registerZoomPhoneTools(
   server.registerTool(
     "provision_zoom_phone",
     {
+      title: "14. Provision Zoom Phone",
       description:
         "Assign US/CA Unlimited, set Display Name to employee first + last name, and assign the explicitly selected phoneNumber to the active Zoom user. Resolves the Zoom number ID automatically. Reuses existing plan and number assignments. Caller ID Name must be set manually in Zoom. Requires explicit confirmation.",
 

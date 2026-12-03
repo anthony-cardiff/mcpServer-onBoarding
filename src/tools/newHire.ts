@@ -19,6 +19,7 @@ export function registerNewHireTools(
   server.registerTool(
     "get_new_hire",
     {
+      title: "02. Get New Hire",
       description:
         "Read a new employee from a specific row of the live Cardiff Rep Credentials Google Sheet. Returns employee and provisioning information but does not return passwords.",
 

@@ -59,6 +59,7 @@ export function registerSalesforceUserTools(
   server.registerTool(
     "preview_salesforce_user",
     {
+      title: "09. Preview Salesforce User",
       description:
         "Preview Salesforce provisioning for a Cardiff new hire. Reads the live Rep Credentials Google Sheet and Salesforce production org. Checks the existing user, Profile, Role, Permission Set Groups, and password availability. Does not create or modify anything.",
 
@@ -549,6 +550,7 @@ export function registerSalesforceUserTools(
   server.registerTool(
     "create_salesforce_user",
     {
+      title: "10. Create Salesforce User",
       description:
         "Create or repair the Salesforce account for a Cardiff new hire using the live Rep Credentials row. If the Salesforce User already exists, the tool resumes provisioning by resetting the password from the stored SF Password and assigning any missing Permission Set Groups. Requires explicit confirmation.",
 

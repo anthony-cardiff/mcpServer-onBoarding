@@ -199,7 +199,11 @@ export function resolveAllowedSalesforcePermissionSetGroup(
   const developerName =
     groupName === "LASER Credit Access"
       ? "LASER_Credit_Access"
-      : groupName;
+      : groupName === "Sales New_Einstein"
+        ? "Sales_New_Einstein"
+        : groupName === "Sales Tools"
+          ? "Sales_Tools"
+          : groupName;
 
 
   assertAllowedSalesforcePermissionSetGroup(

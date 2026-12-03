@@ -55,6 +55,7 @@ export function registerGoogleUserTools(
   server.registerTool(
     "preview_google_user",
     {
+      title: "03. Preview Google User",
       description:
         "Preview the Google Workspace account that would be created for a Cardiff new hire. Reads the live Rep Credentials Google Sheet and checks whether the user already exists. Does not create or modify anything.",
 
@@ -187,6 +188,7 @@ export function registerGoogleUserTools(
   server.registerTool(
     "create_google_user",
     {
+      title: "04. Create Google User",
       description:
         "Create the Google Workspace account for a Cardiff new hire using the employee's live Rep Credentials row. Use only after the user has explicitly approved account creation. The employee password is retrieved internally and is not returned.",
 
